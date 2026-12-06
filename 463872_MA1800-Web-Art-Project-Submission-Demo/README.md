@@ -4,7 +4,7 @@
 
 This is the link to my web-art project hosted on GitHub Pages:
 
-[View my web-art project](https://workshop-outline.github.io/web-art-samples/Sample-02/)
+https://workshop-outline.github.io/ma1800-code/463872_MA1800-Web-Art-Project-Submission-Demo
 
 ## 2. Project Description
 
