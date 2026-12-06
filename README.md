@@ -6,6 +6,8 @@ The workshops focus on HTML and CSS for creative and web-based artistic practice
 Use the link below to access the live versions of the completed weekly coding workshops:
 
 **GitHub Pages:**  
+https://workshop-outline.github.io/ma1800-code/463872_MA1800-Web-Art-Project
+
 https://workshop-outline.github.io/ma1800-code/
 
 https://workshop-outline.github.io/ma1800-code/463872_MA1800-Web-Art-Project-Submission-Demo
