@@ -8,6 +8,9 @@ Use the link below to access the live versions of the completed weekly coding wo
 **GitHub Pages:**  
 https://workshop-outline.github.io/ma1800-code/
 
+https://workshop-outline.github.io/ma1800-code/463872_MA1800-Web-Art-Project-Submission-Demo
+
+
 ## Structure
 
 - `index.html` — main page for the repository
