@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Video Examples</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      background: white;
+      margin: 40px;
+    }
+
+    .video-box {
+      width: 600px;
+      margin-bottom: 40px;
+    }
+
+    video,
+    iframe {
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Video Examples</h1>
+
+  <div class="video-box">
+    <h2>Internal Video File</h2>
+
+    <video controls>
+      <source src="assets/4324764_1.mp4" type="video/mp4">
+    </video>
+  </div>
+
+
+  <div class="video-box">
+    <h2>External Video — YouTube</h2>
+
+    <iframe
+      height="340"
+      src="https://www.youtube.com/embed/YOUR-VIDEO-ID"
+      title="YouTube video"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+
+</html>
